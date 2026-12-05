@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+pydantic>=2
+reportlab
+psycopg2-binary
+cryptography
